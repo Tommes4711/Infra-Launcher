@@ -1,0 +1,9 @@
+Windows Registry Editor Version 5.00
+
+; Chrome-Richtlinie: ssh://-, sftp://- und scp://-Links duerfen ohne Rueckfrage die zugeordnete
+; Anwendung starten (PuTTY bzw. WinSCP). Gilt nur fuer Links auf Webseiten, nicht fuer Lesezeichen.
+; Gilt fuer alle Rechner-Benutzer, daher ist zum Import Administrator noetig.
+; Nach dem Import Chrome komplett beenden und neu starten, danach chrome://policy pruefen.
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome]
+"AutoLaunchProtocolsFromOrigins"="[{\"allowed_origins\": [\"*\"], \"protocol\": \"ssh\"}, {\"allowed_origins\": [\"*\"], \"protocol\": \"sftp\"}, {\"allowed_origins\": [\"*\"], \"protocol\": \"scp\"}]"

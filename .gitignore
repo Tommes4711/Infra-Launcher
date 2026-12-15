@@ -1,0 +1,17 @@
+# Konfiguration mit echten Servernamen
+.env
+*.env
+!.env.example
+
+# Ausgaben der Skripte (enthalten echte Hostnamen und IPs)
+Launcher/
+Bookmarks/
+InfraBookmarks_*.html
+InfraBookmarks-Connectivity_*.csv
+PrismElement-CertImport*.csv
+Infra-Launcher.html
+
+# Editor / System
+.vscode/
+Thumbs.db
+.DS_Store

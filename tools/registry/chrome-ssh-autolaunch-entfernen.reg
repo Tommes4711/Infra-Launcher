@@ -1,0 +1,8 @@
+Windows Registry Editor Version 5.00
+
+; Entfernt die Chrome-Richtlinie fuer ssh://, sftp:// und scp:// wieder (Administrator noetig).
+; Danach Chrome komplett beenden und neu starten, unter chrome://policy pruefen.
+; Zum erneuten Aktivieren chrome-ssh-autolaunch.reg importieren.
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome]
+"AutoLaunchProtocolsFromOrigins"=-
